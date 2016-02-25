@@ -1,4 +1,9 @@
 **R3 (20160219)**
+> * Change default button configuration: recents button is now actually recents button.
+> * Update modem/radio files to v1.7 (thanks imknown)
+> * Upstream fixes and updates
+
+**R3 (20160219)**
 > * Delete suspected trojan: https://github.com/ontherunvaro/android_device_tcl_q39/commit/2d2a046b454e98a405bba96ff4cb7c50e7f7c169
 > * Upstream fixes and updates
 
