@@ -1,4 +1,4 @@
-**R3 (20160219)**
+**R4 (20160225)**
 > * Change default button configuration: recents button is now actually recents button.
 > * Update modem/radio files to v1.7 (thanks imknown)
 > * Upstream fixes and updates
