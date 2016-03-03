@@ -1,3 +1,8 @@
+**R5 (20160303)**
+> * Enable OTA updates
+> * Fix headset buttons for some headsets (needs more testing)
+> * Upstream fixes and updates
+
 **R4 (20160225)**
 > * Change default button configuration: recents button is now actually recents button.
 > * Update modem/radio files to v1.7 (thanks imknown)
