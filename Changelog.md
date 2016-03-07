@@ -1,3 +1,8 @@
+**R6 (20160307)**
+> * Fix video decoding/encoding/recording
+> * Fix tap to wake
+> * Upstream fixes and updates
+
 **R5 (20160303)**
 > * Enable OTA updates
 > * Fix headset buttons for some headsets (needs more testing)
