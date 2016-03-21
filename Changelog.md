@@ -1,3 +1,7 @@
+**R7 (20160320)**
+> * Some tweaks to headset button config, should fix some headsets
+> * Upstream fixes and updates
+
 **R6 (20160307)**
 > * Fix video decoding/encoding/recording
 > * Fix tap to wake
