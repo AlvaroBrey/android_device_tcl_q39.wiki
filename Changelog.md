@@ -1,3 +1,6 @@
+**R8 (20160402)**
+> * Upstream fixes and updates
+
 **R7 (20160320)**
 > * Some tweaks to headset button config, should fix some headsets
 > * Upstream fixes and updates
