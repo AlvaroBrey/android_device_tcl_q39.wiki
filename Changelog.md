@@ -1,3 +1,6 @@
+**R15 (20160915)**
+> * Upstream fixes and updates
+
 **R14 (20160805)**
 > * Upstream fixes and updates
 
@@ -25,7 +28,7 @@
 
 **R6 (20160307)**
 > * Fix video decoding/encoding/recording
-> * Fix tap to wake
+> * Fix tap to wake (mostly)
 
 **R5 (20160303)**
 > * Enable OTA updates
