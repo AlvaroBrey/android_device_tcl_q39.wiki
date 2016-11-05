@@ -1,3 +1,9 @@
+**R18 (20161030)**
+> * Upstream fixes and updates
+
+**R17 (20161015)**
+> * Upstream fixes and updates
+
 **R16 (20161002)**
 > * Upstream fixes and updates
 
