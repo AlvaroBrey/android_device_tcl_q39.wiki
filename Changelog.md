@@ -1,3 +1,14 @@
+**R21 (20161224)**
+> * Upstream fixes and updates
+> * Enable VoLTE (experimental)
+> * Merry Christmas
+
+**R20 (20161204)**
+> * Upstream fixes and updates
+
+**R19 (20161119)**
+> * Upstream fixes and updates
+
 **R18 (20161030)**
 > * Upstream fixes and updates
 
